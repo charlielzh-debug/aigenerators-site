@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "buildCommand": "echo 'Static site'",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/compare/midjourney-vs-dalle",
+      "destination": "/compare/midjourney-vs-dalle/index.html"
+    }
+  ]
+}

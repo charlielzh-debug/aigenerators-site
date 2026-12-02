@@ -1,0 +1,14 @@
+{
+  "name": "aigenerators-site",
+  "version": "1.0.0",
+  "description": "AI Generator Tools Comparison & Reviews",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["ai", "generator", "comparison", "tools", "review"],
+  "author": "",
+  "license": "MIT"
+}
