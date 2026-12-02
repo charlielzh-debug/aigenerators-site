@@ -2,10 +2,18 @@
   "version": 2,
   "buildCommand": "echo 'Static site'",
   "outputDirectory": ".",
-  "redirects": [
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "headers": [
     {
-      "source": "/compare/midjourney-vs-dalle",
-      "destination": "/compare/midjourney-vs-dalle/index.html"
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
     }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/404.html", "status": 404 }
   ]
 }
